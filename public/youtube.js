@@ -1,0 +1,5 @@
+export function youtubeId(value){
+ try{const u=new URL(value);if(!['https:','http:'].includes(u.protocol))return null;let id;if(['youtu.be','www.youtu.be'].includes(u.hostname))id=u.pathname.slice(1);else if(['youtube.com','www.youtube.com','m.youtube.com','youtube-nocookie.com','www.youtube-nocookie.com'].includes(u.hostname)){id=u.pathname==='/watch'?u.searchParams.get('v'): /^\/(embed|shorts|live)\//.test(u.pathname)?u.pathname.split('/')[2]:null;}return /^[\w-]{11}$/.test(id||'')?id:null;}catch{return null;}
+}
+let api;
+export function youtubeAPI(){return api??=new Promise((resolve,reject)=>{if(window.YT?.Player)return resolve(window.YT);const timer=setTimeout(()=>{api=null;reject(Error('YouTube не загрузился. Проверьте интернет и блокировщик.'));},15000);window.onYouTubeIframeAPIReady=()=>{clearTimeout(timer);resolve(window.YT);};const script=document.createElement('script');script.src='https://www.youtube.com/iframe_api';script.onerror=()=>{clearTimeout(timer);api=null;reject(Error('Не удалось подключиться к YouTube.'));};document.head.append(script);});}
