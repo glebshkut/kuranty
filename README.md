@@ -1,6 +1,6 @@
 # Куранты
 
-https://glebshkut.github.io/kuranty/
+https://kyranty.gleb.blog/
 
 Минимальная страница с YouTube-видео https://www.youtube.com/watch?v=nfN9muBmSIk . Момент полуночи — 60-я секунда ролика.
 
@@ -11,3 +11,5 @@ https://glebshkut.github.io/kuranty/
 Время — системные часы устройства. Включите автоматическую синхронизацию ОС, держите страницу открытой и отключите сон. Запрашивается Wake Lock, если браузер поддерживает. После закрытия вкладки запуск невозможен. Реклама, буферизация, ограничения автозапуска и задержки экрана/звука могут нарушить синхронность; абсолютная точность не гарантируется.
 
 GitHub Actions проверяет тесты и публикует `public` на GitHub Pages. Локально: Node.js 20+, `npm start`, http://localhost:3030. Без зависимостей. Проверки: `npm test`.
+
+Custom domain: `kyranty.gleb.blog`. Cloudflare DNS must contain a DNS-only CNAME record named `kyranty` pointing to `glebshkut.github.io`. The custom domain is configured in GitHub Pages settings; enable Enforce HTTPS after GitHub issues its certificate.
