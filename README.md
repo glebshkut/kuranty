@@ -1,6 +1,6 @@
 # Куранты
 
-https://kyranty.gleb.blog/
+https://kuranty.gleb.blog/
 
 Минимальная страница с YouTube-видео https://www.youtube.com/watch?v=nfN9muBmSIk . Момент полуночи — 60-я секунда ролика.
 
@@ -12,4 +12,4 @@ https://kyranty.gleb.blog/
 
 GitHub Actions проверяет тесты и публикует `public` на GitHub Pages. Локально: Node.js 20+, `npm start`, http://localhost:3030. Без зависимостей. Проверки: `npm test`.
 
-Custom domain: `kyranty.gleb.blog`. Cloudflare DNS must contain a DNS-only CNAME record named `kyranty` pointing to `glebshkut.github.io`. The custom domain is configured in GitHub Pages settings; enable Enforce HTTPS after GitHub issues its certificate.
+Custom domain: `kuranty.gleb.blog`. Cloudflare DNS must contain a DNS-only CNAME record named `kuranty` pointing to `glebshkut.github.io`. The custom domain is configured in GitHub Pages settings; enable Enforce HTTPS after GitHub issues its certificate.
